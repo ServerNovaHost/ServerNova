@@ -56,7 +56,7 @@ function App() {
       <header className="flex justify-between items-center px-6 py-4 shadow-lg bg-white/90 dark:bg-gray-900/70 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-200 dark:border-gray-700"> 
         <h1 ref={homeRef} 
         className="text-2xl font-bold tracking-wide drop-shadow-md" > 
-        ServerNova 🌐 
+        ServerVerse 🌐 
         </h1> 
         {/* Hamburger Menu (Mobile Only) */} 
         <div className="md:hidden flex items-center"> 
@@ -84,7 +84,7 @@ function App() {
           Features 
           </button> 
           {/* WhatsApp Button (Always Visible) */} 
-          <a href="https://wa.me/+919167154688?text=Hi%20there!%20I'm%20exploring%20your%20ServerNova%20website%20and%20would%20love%20to%20know%20more%20about%20your%20server%20plans." 
+          <a href="https://wa.me/+919167154688?text=Hi%20there!%20I'm%20exploring%20your%20ServerVerse%20website%20and%20would%20love%20to%20know%20more%20about%20your%20server%20plans." 
           target="_blank" 
           rel="noopener noreferrer" 
           className="flex items-center gap-2 px-3 py-1.5 bg-green-500 text-white rounded-full hover:bg-green-600 transition-all shadow-md" > 
@@ -121,7 +121,7 @@ function App() {
       {/* Hero Section */}
       <section className="text-center py-16">
         <h1 className="text-5xl font-bold mb-4 drop-shadow-lg">
-          Welcome to ServerNova! 🌐
+          Welcome to ServerVerse! 🌐
         </h1>
         <h2 className="text-4xl font-bold mb-4 drop-shadow-lg">
           Powerful Virtual Servers at Best Prices 💻
@@ -211,7 +211,7 @@ function App() {
           <div className="p-6 bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 rounded-xl shadow-lg hover:-translate-y-1 hover:shadow-purple-400/40 transition-all">
             <h3 className="text-xl font-semibold mb-2 text-purple-600 dark:text-purple-400">99.9% Uptime Guarantee</h3>
             <p className="text-gray-700 dark:text-gray-300 text-sm">
-              With global data centers and redundant network infrastructure, ServerNova ensures your services are online around the clock.
+              With global data centers and redundant network infrastructure, ServerVerse ensures your services are online around the clock.
             </p>
           </div>
 
@@ -243,7 +243,7 @@ function App() {
           <div className="p-6 bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 rounded-xl shadow-lg hover:-translate-y-1 hover:shadow-indigo-400/40 transition-all">
             <h3 className="text-xl font-semibold mb-2 text-indigo-600 dark:text-indigo-400">Secure & Reliable</h3>
             <p className="text-gray-700 dark:text-gray-300 text-sm">
-              ServerNova uses enterprise-grade encryption and security firewalls to keep your servers safe from DDoS or unauthorized access.
+              ServerVerse uses enterprise-grade encryption and security firewalls to keep your servers safe from DDoS or unauthorized access.
             </p>
           </div>
 
@@ -310,7 +310,7 @@ function App() {
           {/* Card 3 */}
           <div className="p-6 bg-white dark:bg-gray-900 rounded-xl shadow-lg hover:-translate-y-1 transition-all duration-300 border border-gray-200 dark:border-gray-700">
             <p className="text-gray-700 dark:text-gray-300 italic">
-              “Their VPS speed is unbeatable. Been using ServerNova for 6 months — zero downtime and great customer service.”
+              “Their VPS speed is unbeatable. Been using ServerVerse for 6 months — zero downtime and great customer service.”
             </p>
             <div className="flex items-center mt-4 gap-4">
               <img
@@ -378,7 +378,7 @@ function App() {
           Need help? <span className="text-green-600 dark:text-green-400">We’re on it.</span>
         </h2>
         <p className="text-base text-gray-700 dark:text-gray-300 max-w-md mx-auto mb-5 leading-relaxed">
-          Our <span className="font-semibold text-green-600 dark:text-green-400">ServerNova</span> experts are available 24×7.
+          Our <span className="font-semibold text-green-600 dark:text-green-400">ServerVerse</span> experts are available 24×7.
           Contact us anytime if you need support.
         </p>
 
@@ -386,7 +386,7 @@ function App() {
         <div className="flex items-center gap-4 flex justify-center items-center gap-4 mt-6">
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/+919167154688?text=Hi!%20I%20am%20exploring%20ServerNova%20and%20want%20to%20know%20more%20about%20your%20servers."
+        href="https://wa.me/+919167154688?text=Hi!%20I%20am%20exploring%20ServerVerse%20and%20want%20to%20know%20more%20about%20your%20servers."
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white 
@@ -414,7 +414,7 @@ function App() {
 
       <footer className="relative flex items-center justify-center py-6 border-t border-gray-300 dark:border-gray-700 text-sm bg-white/20 dark:bg-black/30 backdrop-blur-lg shadow-inner">
   <p className="text-gray-700 dark:text-gray-300">
-    © {new Date().getFullYear()} <span className="font-semibold text-blue-500">ServerNova</span> — All rights reserved.
+    © {new Date().getFullYear()} <span className="font-semibold text-blue-500">ServerVerse</span> — All rights reserved.
   </p>
 
   {/* Telegram Icon on Right inside Circle */}
